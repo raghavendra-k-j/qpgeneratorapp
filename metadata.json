@@ -1,0 +1,5 @@
+{
+  "name": "AI Question Paper Generator",
+  "description": "An AI-powered application to generate custom question papers from provided content and patterns. Features various input methods and a clean, printable output format.",
+  "requestFramePermissions": []
+}
